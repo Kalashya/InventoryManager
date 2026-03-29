@@ -1,0 +1,14 @@
+{
+  "code": "trashcanplaceholder",
+  "class": "Item",
+  "maxstacksize": 1,
+  "creativeinventory": {
+    
+  },
+  "attributes": {
+    "handbook": { "exclude": true }
+  },
+  "textures": {
+    "base": { "base": "inventorymanager:item/trashcanplaceholder" }
+  }
+}

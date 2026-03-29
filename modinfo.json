@@ -1,0 +1,16 @@
+﻿{
+    "type":  "code",
+    "modid":  "inventorymanager",
+    "name":  "Inventory Manager",
+    "authors":  [
+                    "KalashYa"
+                ],
+    "description":  "Advanced inventory management with loot filtering, item deletion with safety mechanism, sorting, and auto push/pull to containers",
+    "version":  "1.3.4",
+    "dependencies":  {
+                         "game":  "1.21.0"
+                     },
+    "side":  "universal",
+    "requiredOnClient":  true,
+    "requiredOnServer":  false
+}
